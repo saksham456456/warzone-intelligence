@@ -10,7 +10,7 @@ const http  = require('http');
 const https = require('https');
 
 const API_KEY = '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';
-const PORT    = 3000;
+const PORT    = process.env.PORT || 3000;
 const TODAY   = new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
 
 const PROMPT_SYS = `You are a military conflict intelligence analyst with real-time web access. Today is ${TODAY}. Return ONLY a valid raw JSON array — no markdown, no code fences, no explanation. Just the JSON array starting with [ and ending with ].`;
